@@ -1,6 +1,6 @@
-# 🌴 Nicmadlz
+# 🌴 nicmadlz
 
-Hi there 👋 welcome to my GitHub! I like turning ideas into code, learning new tech, and sometimes breaking stuff just to see how it works. Currently into JavaScript, Java, Python and exploring how things run behind the scenes on the internet 💻☁️
+Hi there 👋 welcome to my GitHub! I like turning ideas into code, learning new tech, and sometimes breaking stuff just to see how it works. Currently into JavaScript, TypeScript, Java, Python and exploring how things run behind the scenes on the internet 💻☁️
 
 ---
 
@@ -11,6 +11,7 @@ Hi there 👋 welcome to my GitHub! I like turning ideas into code, learning new
 <img align="left" alt="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="padding-right:10px;" />
 <img align="left" alt="GitHub" width="30px" src="https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png" style="padding-right:10px;" />
 <img align="left" alt="Python" width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="padding-right:10px;" />
+<img align="left" alt="TypeScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" style="padding-right:10px;" />
 
 
 <br />
