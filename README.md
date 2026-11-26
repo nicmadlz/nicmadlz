@@ -1,4 +1,4 @@
-# 🌴 nicmadlz
+# nicmadlz
 
 Hi there 👋 welcome to my GitHub! I like turning ideas into code, learning new tech, and sometimes breaking stuff just to see how it works. Currently into JavaScript, TypeScript, Java, Python and exploring how things run behind the scenes on the internet 💻☁️
 
